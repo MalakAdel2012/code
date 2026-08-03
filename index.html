@@ -1,0 +1,1220 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="UTF-8">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta name="author" content="Code102">
+      <meta name="description" content="Code102 - Programming Courses & Academy HTML Template">
+      <title>Code102 - Learn To Code</title>
+      <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Poppins:wght@300;400;500;600;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet"/>
+      <!-- Bootstrap 5.3 -->
+      <link href="css/bootstrap.min.css" rel="stylesheet"/>
+      <!-- AOS Animate on Scroll -->
+      <link href="css/aos.css" rel="stylesheet"/>
+      <!-- Swiper -->
+      <link href="css/swiper-bundle.min.css" rel="stylesheet"/>
+      <!-- all min css -->
+      <link rel="stylesheet" href="css/all.min.css"/>
+      <!-- magnific CSS -->
+      <link rel="stylesheet" href="css/magnific-popup.css"/>
+      <!-- Style CSS -->
+      <link rel="stylesheet" href="css/style.css" />
+
+   </head>
+   <body>
+      <!-- ============================================================
+         TOP BAR
+         ============================================================ -->
+      <div id="topbar">
+         <div class="container">
+            <div class="d-flex justify-content-between align-items-center flex-wrap gap-2">
+               <div class="top-contact d-flex flex-wrap">
+                  <span><i class="fas fa-phone-alt"></i>+01223567890</span>
+                  <span><i class="fas fa-envelope"></i>hello@code102.com</span>
+                  <span><i class="fas fa-map-marker-alt"></i>Cairo, Egypt</span>
+               </div>
+               <div class="d-flex align-items-center gap-3">
+                  <span class="ttag"><i class="fas fa-fire me-1"></i>Free first course!</span>
+                  <div class="tsoc">
+                     <a href="#"><i class="fab fa-facebook-f"></i></a>
+                     <a href="#"><i class="fab fa-instagram"></i></a>
+                     <a href="#"><i class="fab fa-linkedin"></i></a>
+                     <a href="#"><i class="fab fa-youtube"></i></a>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+      <!-- ============================================================
+         NAVBAR
+         ============================================================ -->
+      <nav class="navbar navbar-expand-lg" id="nav">
+         <div class="container">
+            <a class="navbar-brand" href="#">
+               <div class="blogo">
+                  <div class="bico"><i class="fas fa-code"></i></div>
+                  <div>
+                     <div class="bname">Code<span>102</span></div>
+                     <div class="bsub">From Zero To Pro</div>
+                  </div>
+               </div>
+            </a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navmenu">
+            <i class="fas fa-bars" style="color:var(--primary);font-size:1.35rem;"></i>
+            </button>
+            <div class="collapse navbar-collapse" id="navmenu">
+               <ul class="navbar-nav mx-auto">
+                  <li class="nav-item"><a class="nav-link active" href="#hero">Home</a></li>
+                  <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                  <li class="nav-item"><a class="nav-link" href="#courses">Courses</a></li>
+                  <li class="nav-item"><a class="nav-link" href="#instructors">Instructors</a></li>
+                  <li class="nav-item"><a class="nav-link" href="#reservation">Enroll</a></li>
+                  <li class="nav-item"><a class="nav-link" href="#testimonials">Reviews</a></li>
+                  <li class="nav-item"><a class="nav-link" href="#contact-section">Contact</a></li>
+               </ul>
+               <div class="d-flex align-items-center gap-1">
+                  <!-- FIX 1: Search button -->
+                  <button id="navSearchBtn" title="Search"><i class="fas fa-search"></i></button>
+                  <a href="#courses" class="nav-link nav-cta"><i class="fas fa-graduation-cap me-1"></i>Enroll Now</a>
+               </div>
+            </div>
+         </div>
+      </nav>
+      <!-- ============================================================
+         FIX 1 : SEARCH OVERLAY POPUP
+         ============================================================ -->
+      <div id="searchOv">
+         <button class="sovclose" id="searchClose"><i class="fas fa-times"></i></button>
+         <div class="sovbox">
+            <h4>What do you want to learn today?</h4>
+            <div class="sovinput">
+               <input type="text" id="searchInput" placeholder="Search Python, Web, AI, Mobile..." autocomplete="off"/>
+               <button><i class="fas fa-search"></i></button>
+            </div>
+            <!-- Categories inside search box -->
+            <div class="sovcats">
+               <div class="sovcat active" data-cat="all">
+                  <img src="img/pngtree-abstract-technology-background-of-software-development-with-programming-code-photo-image_30924400.jpg" alt=""/>All Courses
+               </div>
+               <div class="sovcat" data-cat="web">
+                  <img src="img/pngtree-abstract-programming-workflow-on-a-genuine-python-code-development-screen-photo-image_28458254.jpg" alt=""/>Web Development
+               </div>
+               <div class="sovcat" data-cat="python">
+                  <img src="img/pngtree-authentic-php-code-development-an-abstract-view-of-the-programming-workflow-photo-image_28458218.jpg" alt=""/>Python
+               </div>
+               <div class="sovcat" data-cat="mobile">
+                  <img src="img/pngtree-computer-programming-code-background-picture-image_990659.jpg" alt=""/>Mobile Apps
+               </div>
+               <div class="sovcat" data-cat="ai">
+                  <img src="img/pngtree-programming-software-development-on-a-computer-screen-for-modern-applications-photo-image_48531912.jpg" alt=""/>AI & Data
+               </div>
+               <div class="sovcat" data-cat="cyber">
+                  <img src="img/1353890c3fd49bb972e1c0966cc35fcc.jpg" alt=""/>Cyber Security
+               </div>
+               <div class="sovcat" data-cat="ui">
+                  <img src="img/th.webp" alt=""/>UI/UX Design
+               </div>
+            </div>
+            <div class="sovtrend">
+               <p><i class="fas fa-fire me-1" style="color:var(--accent);"></i>Trending Courses</p>
+               <span class="ttag">Full Stack</span>
+               <span class="ttag">React</span>
+               <span class="ttag">Python Django</span>
+               <span class="ttag">Machine Learning</span>
+               <span class="ttag">Flutter</span>
+               <span class="ttag">JavaScript</span>
+            </div>
+         </div>
+      </div>
+      <!-- ============================================================
+         HERO
+         ============================================================ -->
+      <section id="hero">
+         <div class="hs hs1"></div>
+         <div class="hs hs2"></div>
+         <div class="hbgtxt">CODE</div>
+         <div class="container">
+            <div class="row align-items-center g-5" style="min-height:88vh;">
+               <div class="col-lg-6">
+                  <div class="hbadge">
+                     <div class="hbi"><i class="fas fa-star"></i></div>
+                     <span>#1 Rated Programming Academy</span>
+                  </div>
+                  <h1 class="htitle">Learn To <span class="hl">Code</span><br/>From Zero To Pro</h1>
+                  <p class="hdesc">Master Web Development, Python, AI, and Mobile Apps with expert instructors. Start your coding journey today with real projects and certificates.</p>
+                  <div class="d-flex flex-wrap gap-3 mb-2">
+                     <a href="#courses" class="btn-red"><i class="fas fa-graduation-cap"></i>Explore Courses</a>
+                     <!-- FIX 2: Magnific popup video trigger -->
+					 <a href="https://www.youtube.com/watch?v=RXv_uIN6e-Y" class="magnific_popup btn-play popup-youtube">
+						<div class="pico"><i class="fas fa-play"></i></div>
+						<span>Watch Our Story</span>
+					 </a>
+                  </div>
+                  <div class="hstats d-flex gap-3 flex-wrap mt-4">
+                     <div class="hstat"><span class="snum">5000<em>+</em></span><small>Students</small></div>
+                     <div class="sdiv"></div>
+                     <div class="hstat"><span class="snum">50<em>+</em></span><small>Courses</small></div>
+                     <div class="sdiv"></div>
+                     <div class="hstat"><span class="snum">25<em>+</em></span><small>Instructors</small></div>
+                     <div class="sdiv"></div>
+                     <div class="hstat"><span class="snum">5<em>yr</em></span><small>Experience</small></div>
+                  </div>
+               </div>
+               <div class="col-lg-6">
+                  <div style="position:relative;text-align:center;">
+                     <div class="hcircle">
+                        <img src="img/OIP (31).webp" alt="Coding"/>
+                     </div>
+                     <div class="fcard fc1">
+                        <div class="fcoi r"><i class="fas fa-certificate"></i></div>
+                        <div><span class="fcnum">Certified</span><span class="fcsm">Get Certificate</span></div>
+                     </div>
+                     <div class="fcard fc2">
+                        <div class="fcoi y"><i class="fas fa-star"></i></div>
+                        <div><span class="fcnum">4.9/5</span><span class="fcsm">2k+ reviews</span></div>
+                     </div>
+                     <div class="fcard fc3">
+                        <div class="fcoi g"><i class="fas fa-clock"></i></div>
+                        <div><span class="fcnum">24/7</span><span class="fcsm">Access</span></div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </section>
+      <!-- MARQUEE -->
+      <div class="mqsec">
+         <div class="mqtrack">
+            <div class="mqitem"><i class="fas fa-circle"></i>Web Development</div>
+            <div class="mqitem"><i class="fas fa-circle"></i>Python & Django</div>
+            <div class="mqitem"><i class="fas fa-circle"></i>React & Next.js</div>
+            <div class="mqitem"><i class="fas fa-circle"></i>Mobile with Flutter</div>
+            <div class="mqitem"><i class="fas fa-circle"></i>AI & Machine Learning</div>
+            <div class="mqitem"><i class="fas fa-circle"></i>Data Science</div>
+            <div class="mqitem"><i class="fas fa-circle"></i>Cyber Security</div>
+            <div class="mqitem"><i class="fas fa-circle"></i>Web Development</div>
+            <div class="mqitem"><i class="fas fa-circle"></i>Python & Django</div>
+            <div class="mqitem"><i class="fas fa-circle"></i>React & Next.js</div>
+            <div class="mqitem"><i class="fas fa-circle"></i>Mobile with Flutter</div>
+            <div class="mqitem"><i class="fas fa-circle"></i>AI & Machine Learning</div>
+            <div class="mqitem"><i class="fas fa-circle"></i>Data Science</div>
+            <div class="mqitem"><i class="fas fa-circle"></i>Cyber Security</div>
+         </div>
+      </div>
+      <!-- CATEGORY -->
+      <section id="category" style="background:#F5F5F5;">
+         <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+               <span class="slbl" style="color:#808080;">What We Offer</span>
+               <h2 class="stitle" style="color:#000;">Browse by <span style="color:#808080;">Track</span></h2>
+               <div class="sline" style="background:#808080;"></div>
+               <p class="sdesc mx-auto" style="max-width:480px; color:#111;">From Web Development to AI and Mobile Apps - choose your programming path</p>
+            </div>
+            <div class="row g-3 justify-content-center">
+               <div class="col-6 col-sm-4 col-md-3 col-lg-2" data-aos="zoom-in" data-aos-delay="0">
+                  <div class="catcard active" data-filter="all" style="border:1px solid #808080;">
+                     <img class="catimg" src="img/OIP (32).webp" alt=""/>
+                     <div class="catnm" style="color:#000;">All Courses</div>
+                     <div class="catct" style="color:#808080;">50 Courses</div>
+                  </div>
+               </div>
+               <div class="col-6 col-sm-4 col-md-3 col-lg-2" data-aos="zoom-in" data-aos-delay="70">
+                  <div class="catcard" data-filter="web" style="border:1px solid #808080;">
+                     <img class="catimg" src="img/download (17).webp" alt=""/>
+                     <div class="catnm" style="color:#000;">Web Dev</div>
+                     <div class="catct" style="color:#808080;">12 Courses</div>
+                  </div>
+               </div>
+               <div class="col-6 col-sm-4 col-md-3 col-lg-2" data-aos="zoom-in" data-aos-delay="140">
+                  <div class="catcard" data-filter="python" style="border:1px solid #808080;">
+                     <img class="catimg" src="img/download (17).webp" alt=""/>
+                     <div class="catnm" style="color:#000;">Python</div>
+                     <div class="catct" style="color:#808080;">8 Courses</div>
+                  </div>
+               </div>
+               <div class="col-6 col-sm-4 col-md-3 col-lg-2" data-aos="zoom-in" data-aos-delay="210">
+                  <div class="catcard" data-filter="mobile" style="border:1px solid #808080;">
+                     <img class="catimg" src="img/OIP (32).webp" alt=""/>
+                     <div class="catnm" style="color:#000;">Mobile Apps</div>
+                     <div class="catct" style="color:#808080;">7 Courses</div>
+                  </div>
+               </div>
+               <div class="col-6 col-sm-4 col-md-3 col-lg-2" data-aos="zoom-in" data-aos-delay="280">
+                  <div class="catcard" data-filter="ai" style="border:1px solid #808080;">
+                     <img class="catimg" src="img/th.webp" alt=""/>
+                     <div class="catnm" style="color:#000;">AI & Data</div>
+                     <div class="catct" style="color:#808080;">10 Courses</div>
+                  </div>
+               </div>
+               <div class="col-6 col-sm-4 col-md-3 col-lg-2" data-aos="zoom-in" data-aos-delay="350">
+                  <div class="catcard" data-filter="cyber" style="border:1px solid #808080;">
+                     <img class="catimg" src="img/pngtree-programming-software-development-on-a-computer-screen-for-modern-applications-photo-image_48531912.jpg" alt=""/>
+                     <div class="catnm" style="color:#000;">Cyber Security</div>
+                     <div class="catct" style="color:#808080;">6 Courses</div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </section>
+      <!-- ABOUT -->
+      <section id="about">
+         <div class="container">
+            <div class="row align-items-center g-5">
+               <div class="col-lg-5" data-aos="fade-right">
+                  <div class="astack">
+                     <div class="aexp" style="background:#000; color:#FFF;"><span class="anum">5+</span><small>Years of<br/>Excellence</small></div>
+                     <div class="amain"><img src="img/pngtree-authentic-php-code-development-an-abstract-view-of-the-programming-workflow-photo-image_28458218.jpg" alt="Coding Academy"/></div>
+                     <div class="asm"><img src="img/1353890c3fd49bb972e1c0966cc35fcc.jpg" alt=""/></div>
+                  </div>
+               </div>
+               <div class="col-lg-7" data-aos="fade-left">
+                  <span class="slbl" style="color:#808080;">Our Story</span>
+                  <h2 class="stitle text-start" style="color:#000;">We Help You Become a<br/><span style="color:#808080;">Professional Developer</span></h2>
+                  <div class="sline lft" style="background:#808080;"></div>
+                  <p class="sdesc mb-4" style="color:#111;">Founded in 2021, Code102 started as a small coding bootcamp with one goal - to teach real-world programming skills. Today we're proud to graduate thousands of developers every year with job-ready skills.</p>
+                  <div class="mb-4">
+                     <div class="fti">
+                        <div class="ftico" style="background:#000; color:#FFF;"><i class="fas fa-laptop-code"></i></div>
+                        <div>
+                           <h6 style="color:#000;">100% Hands-On Projects</h6>
+                           <p style="color:#111;">Build real websites, apps and AI models. Every course includes 3+ portfolio projects.</p>
+                        </div>
+                     </div>
+                     <div class="fti">
+                        <div class="ftico" style="background:#808080; color:#FFF;"><i class="fas fa-award"></i></div>
+                        <div>
+                           <h6 style="color:#000;">Industry-Recognized Certificate</h6>
+                           <p style="color:#111;">Get a verified certificate after each course to boost your CV and LinkedIn.</p>
+                        </div>
+                     </div>
+                     <div class="fti">
+                        <div class="ftico" style="background:#000; color:#FFF;"><i class="fas fa-user-tie"></i></div>
+                        <div>
+                           <h6 style="color:#000;">Career Support & Mentorship</h6>
+                           <p style="color:#111;">1-on-1 mentorship, CV review and interview prep to help you get hired.</p>
+                        </div>
+                     </div>
+                  </div>
+                  <a href="#courses" class="btn-red" style="background:#000; color:#FFF; border:1px solid #808080;"><i class="fas fa-book-open"></i>View All Courses</a>
+               </div>
+            </div>
+         </div>
+      </section>
+      <!-- ============================================================
+         COURSES : FIX 3 (filter works) + FIX 4 (plus opens popup)
+         ============================================================ -->
+      <section id="courses" style="background:#F5F5F5;">
+         <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+               <span class="slbl" style="color:#808080;">What's New</span>
+               <h2 class="stitle" style="color:#000;">Our Programming <span style="color:#808080;">Courses</span></h2>
+               <div class="sline" style="background:#808080;"></div>
+            </div>
+            <!-- FIX 3 : filter buttons -->
+            <div class="text-center mb-4" data-aos="fade-up">
+               <button class="filtbtn active" data-f="all" style="border:1px solid #808080;">All</button>
+               <button class="filtbtn" data-f="web" style="border:1px solid #808080;">Web Dev</button>
+               <button class="filtbtn" data-f="python" style="border:1px solid #808080;">Python</button>
+               <button class="filtbtn" data-f="mobile" style="border:1px solid #808080;">Mobile</button>
+               <button class="filtbtn" data-f="ai" style="border:1px solid #808080;">AI</button>
+               <button class="filtbtn" data-f="cyber" style="border:1px solid #808080;">Cyber</button>
+               <button class="filtbtn" data-f="ui" style="border:1px solid #808080;">UI/UX</button>
+            </div>
+            <div class="row g-4" id="mgrid">
+               <!-- CARD 1: Web -->
+               <div class="col-sm-6 col-lg-4 mwrap" data-c="web" data-aos="fade-up">
+                  <div class="mcard"
+                     data-img="img/OIP(32).webp"
+                     data-title="Full Stack Web Development"
+                     data-cat="Web Development"
+                     data-price="$99" data-old="$199"
+                     data-rating="4.9" data-reviews="128"
+                     data-cal="40h" data-time="12"
+                     data-desc="Learn HTML, CSS, JavaScript, React, Node.js and MongoDB. Build 5 real projects and deploy them to production."
+                     data-tags="Bestseller,React,JavaScript">
+                     <div class="mimg">
+                        <img src="img/OIP (32).webp" alt="Web Dev"/>
+                        <div class="mbdg hot" style="background:#000;"><i class="fas fa-star"></i> Hot</div>
+                        <div class="mhrt"><i class="far fa-heart"></i></div>
+                     </div>
+                     <div class="mbody">
+                        <div class="mcat" style="color:#808080;">Web Development</div>
+                        <div class="mtit" style="color:#000;">Full Stack Web Development</div>
+                        <div class="mdesc" style="color:#111;">HTML, CSS, JS, React, Node.js + 5 Projects</div>
+                        <div class="mfoot">
+                           <div>
+                              <div class="mprice" style="color:#000;">$99 <small style="color:#808080;">$199</small></div>
+                              <div class="mstars"><i class="fas fa-star" style="color:#808080;"></i> <span style="color:#808080;font-size:.7rem;">(128)</span></div>
+                           </div>
+                           <button class="madd" style="background:#000;" title="View Details"><i class="fas fa-plus"></i></button>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+               <!-- CARD 2: Python -->
+               <div class="col-sm-6 col-lg-4 mwrap" data-c="python" data-aos="fade-up" data-aos-delay="80">
+                  <div class="mcard"
+                     data-img="img/OIP(31).webp"
+                     data-title="Python for Beginners to Advanced"
+                     data-cat="Python"
+                     data-price="$89" data-old="$149"
+                     data-rating="4.8" data-reviews="95"
+                     data-cal="35h" data-time="18"
+                     data-desc="From Python basics to Django, Flask, Data Analysis and Automation. Includes real-world projects and exercises."
+                     data-tags="Beginner,Django,Data">
+                     <div class="mimg">
+                        <img src="img/OIP (31).webp" alt="Python"/>
+                        <div class="mbdg new" style="background:#808080;"><i class="fas fa-star"></i> New</div>
+                        <div class="mhrt"><i class="far fa-heart"></i></div>
+                     </div>
+                     <div class="mbody">
+                        <div class="mcat" style="color:#808080;">Python</div>
+                        <div class="mtit" style="color:#000;">Python for Beginners to Advanced</div>
+                        <div class="mdesc" style="color:#111;">Python, Django, Flask, Pandas + Projects</div>
+                        <div class="mfoot">
+                           <div>
+                              <div class="mprice" style="color:#000;">$89 <small style="color:#808080;">$149</small></div>
+                              <div class="mstars"><i class="fas fa-star" style="color:#808080;"></i> <span style="color:#808080;font-size:.7rem;">(95)</span></div>
+                           </div>
+                           <button class="madd" style="background:#000;" title="View Details"><i class="fas fa-plus"></i></button>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+               <!-- CARD 3: Mobile -->
+               <div class="col-sm-6 col-lg-4 mwrap" data-c="mobile" data-aos="fade-up" data-aos-delay="160">
+                  <div class="mcard"
+                     data-img="img/OIP(17).webp"
+                     data-title="Flutter Mobile App Development"
+                     data-cat="Mobile"
+                     data-price="$79" data-old="$129"
+                     data-rating="5.0" data-reviews="210"
+                     data-cal="30h" data-time="15"
+                     data-desc="Build iOS and Android apps with one codebase using Flutter and Dart. Publish your app to Google Play and App Store."
+                     data-tags="Bestseller,Flutter,Mobile">
+                     <div class="mimg">
+                        <img src="img/download (17).webp" alt="Flutter"/>
+                        <div class="mbdg" style="background:#000;"><i class="fas fa-star"></i> Best Seller</div>
+                        <div class="mhrt"><i class="far fa-heart"></i></div>
+                     </div>
+                     <div class="mbody">
+                        <div class="mcat" style="color:#808080;">Mobile Apps</div>
+                        <div class="mtit" style="color:#000;">Flutter Mobile App Development</div>
+                        <div class="mdesc" style="color:#111;">Flutter, Dart, Firebase + Publish App</div>
+                        <div class="mfoot">
+                           <div>
+                              <div class="mprice" style="color:#000;">$79 <small style="color:#808080;">$129</small></div>
+                              <div class="mstars"><i class="fas fa-star" style="color:#808080;"></i> <span style="color:#808080;font-size:.7rem;">(210)</span></div>
+                           </div>
+                           <button class="madd" style="background:#000;" title="View Details"><i class="fas fa-plus"></i></button>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+               <!-- CARD 4: AI -->
+               <div class="col-sm-6 col-lg-4 mwrap" data-c="ai" data-aos="fade-up">
+                  <div class="mcard"
+                     data-img="img/OIP(16).webp"
+                     data-title="Machine Learning with Python"
+                     data-cat="AI & Data"
+                     data-price="$109" data-old="$199"
+                     data-rating="4.5" data-reviews="74"
+                     data-cal="45h" data-time="10"
+                     data-desc="Learn Scikit-learn, Pandas, NumPy, and build real ML models. Covers regression, classification, clustering and model deployment."
+                     data-tags="AI,Python,Data">
+                     <div class="mimg">
+                        <img src="img/download (16).webp" alt="ML"/>
+                        <div class="mhrt"><i class="far fa-heart"></i></div>
+                     </div>
+                     <div class="mbody">
+                        <div class="mcat" style="color:#808080;">AI & Data</div>
+                        <div class="mtit" style="color:#000;">Machine Learning with Python</div>
+                        <div class="mdesc" style="color:#111;">Scikit-learn, Pandas, NumPy + Real Projects</div>
+                        <div class="mfoot">
+                           <div>
+                              <div class="mprice" style="color:#000;">$109</div>
+                              <div class="mstars"><i class="fas fa-star" style="color:#808080;"></i> <span style="color:#808080;font-size:.7rem;">(74)</span></div>
+                           </div>
+                           <button class="madd" style="background:#000;" title="View Details"><i class="fas fa-plus"></i></button>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+               <!-- CARD 5: Cyber -->
+               <div class="col-sm-6 col-lg-4 mwrap" data-c="cyber" data-aos="fade-up" data-aos-delay="80">
+                  <div class="mcard"
+                     data-img="img/pngtree-programming-software-development-on-a-computer-screen-for-modern-applications-photo-image_48531912.jpg"
+                     data-title="Ethical Hacking & Cyber Security"
+                     data-cat="Cyber Security"
+                     data-price="$119" data-old="$179"
+                     data-rating="4.9" data-reviews="56"
+                     data-cal="50h" data-time="8"
+                     data-desc="Learn penetration testing, network security, and ethical hacking. Includes Kali Linux, Wireshark, and real lab exercises."
+                     data-tags="Security,New,Hacking">
+                     <div class="mimg">
+                        <img src="img/pngtree-programming-software-development-on-a-computer-screen-for-modern-applications-photo-image_48531912.jpg" alt="Cyber"/>
+                        <div class="mbdg new" style="background:#808080;"><i class="fas fa-star"></i> New</div>
+                        <div class="mhrt"><i class="far fa-heart"></i></div>
+                     </div>
+                     <div class="mbody">
+                        <div class="mcat" style="color:#808080;">Cyber Security</div>
+                        <div class="mtit" style="color:#000;">Ethical Hacking & Cyber Security</div>
+                        <div class="mdesc" style="color:#111;">Pen Testing, Kali Linux, Network Security</div>
+                        <div class="mfoot">
+                           <div>
+                              <div class="mprice" style="color:#000;">$119 <small style="color:#808080;">$179</small></div>
+                              <div class="mstars"><i class="fas fa-star" style="color:#808080;"></i> <span style="color:#808080;font-size:.7rem;">(56)</span></div>
+                           </div>
+                           <button class="madd" style="background:#000;" title="View Details"><i class="fas fa-plus"></i></button>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+               <!-- CARD 6: UI/UX -->
+               <div class="col-sm-6 col-lg-4 mwrap" data-c="ui" data-aos="fade-up" data-aos-delay="160">
+                  <div class="mcard"
+                     data-img="img/th.webp"
+                     data-title="UI/UX Design with Figma"
+                     data-cat="UI/UX"
+                     data-price="$69" data-old="$99"
+                     data-rating="4.9" data-reviews="88"
+                     data-cal="25h" data-time="20"
+                     data-desc="Master Figma, user research, wireframing and prototyping. Design beautiful websites and mobile apps with real client projects."
+                     data-tags="Design,Figma,Beginner">
+                     <div class="mimg">
+                        <img src="img/th.webp" alt="UI/UX"/>
+                        <div class="mbdg hot" style="background:#000;">Instructor's Pick</div>
+                        <div class="mhrt"><i class="far fa-heart"></i></div>
+                     </div>
+                     <div class="mbody">
+                        <div class="mcat" style="color:#808080;">UI/UX</div>
+                        <div class="mtit" style="color:#000;">UI/UX Design with Figma</div>
+                        <div class="mdesc" style="color:#111;">Figma, Wireframing, Prototyping + Projects</div>
+                        <div class="mfoot">
+                           <div>
+                              <div class="mprice" style="color:#000;">$69</div>
+                              <div class="mstars"><i class="fas fa-star" style="color:#808080;"></i> <span style="color:#808080;font-size:.7rem;">(88)</span></div>
+                           </div>
+                           <button class="madd" style="background:#000;" title="View Details"><i class="fas fa-plus"></i></button>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+            <!-- end #mgrid -->
+            <div class="text-center mt-5"><a href="#courses" class="btn-red" style="background:#000; color:#FFF; border:1px solid #808080;"><i class="fas fa-th-large"></i>View All Courses</a></div>
+         </div>
+      </section>
+	  
+	  
+      <!-- ============================================================
+         FIX 4 : COURSE DETAIL POPUP MODAL
+         ============================================================ -->
+      <div id="menuPop">
+         <div class="mpbox" style="border:2px solid #808080;">
+            <button class="mpclose" id="mpClose"><i class="fas fa-times"></i></button>
+            <div class="mpimg">
+               <img id="mpImg" src="" alt=""/></div>
+            <div class="mpbody">
+               <div id="mpCat" style="color:#808080;"></div>
+               <div id="mpTitle" style="color:#000;"></div>
+               <div id="mpStars"></div>
+               <div id="mpDesc" style="color:#111;"></div>
+               <div id="mpPrice" style="color:#000;"></div>
+               <div class="mpmeta" id="mpMeta" style="color:#808080;"></div>
+               <div class="mpqty">
+                  <button class="mpqbtn" id="mpMinus" style="background:#000; color:#FFF;">-</button>
+                  <span class="mpqnum" id="mpQnum">1</span>
+                  <button class="mpqbtn" id="mpPlus" style="background:#000; color:#FFF;">+</button>
+                  <span style="font-size:.82rem;color:#808080;margin-left:9px;">months access</span>
+               </div>
+               <div class="mptags" id="mpTags"></div>
+               <button class="mpaddcart" id="mpAddCart" style="background:#000; color:#FFF;"><i class="fas fa-graduation-cap"></i>Enroll Now</button>
+            </div>
+         </div>
+      </div>
+      <!-- SPECIAL OFFER -->
+      <section id="special" style="background:#000; color:#FFF;">
+         <div class="spbg"></div>
+         <div class="container" style="position:relative;z-index:2;">
+            <div class="row align-items-center g-5">
+               <div class="col-lg-6" data-aos="fade-right">
+                  <div class="sptag" style="background:#808080;"><i class="fas fa-bolt me-1"></i>Limited Time Offer</div>
+                  <h2 class="sptitle" style="color:#FFF;">Get 50% Off<br/>Full Stack<br/><span style="color:#808080;">Web Bundle</span></h2>
+                  <p class="spdesc" style="color:#FFF;">Don't miss this deal - get HTML, CSS, JS, React and Node.js courses + 5 projects and certificate at half price.</p>
+                  <div class="cdwrap">
+                     <div class="cditem" style="border:1px solid #808080;"><span class="cdnum" id="cdH">08</span><span class="cdlbl">Hours</span></div>
+                     <div class="cditem" style="border:1px solid #808080;"><span class="cdnum" id="cdM">45</span><span class="cdlbl">Minutes</span></div>
+                     <div class="cditem" style="border:1px solid #808080;"><span class="cdnum" id="cdS">30</span><span class="cdlbl">Seconds</span></div>
+                  </div>
+                  <a href="#courses" class="btn-red" style="background:#FFF; color:#000;"><i class="fas fa-graduation-cap"></i>Grab the Deal</a>
+               </div>
+               <div class="col-lg-6" data-aos="fade-left">
+                  <div class="spimgw">
+                     <div class="spglow" style="background:#808080;"></div>
+                     <div class="sppbdg"><span class="old">$199</span><span class="np">$99</span></div>
+                     <img src="img/1353890c3fd49bb972e1c0966cc35fcc.jpg"/>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </section>
+	  
+	  
+      <!-- ============================================================
+         GALLERY : STUDENT PROJECTS SHOWCASE
+         ============================================================ -->
+      <section id="gallery">
+         <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+               <span class="slbl" style="color:#808080;">Student Work</span>
+               <h2 class="stitle" style="color:#000;">Check Out Our <span style="color:#808080;">Student Projects</span></h2>
+               <div class="sline" style="background:#808080;"></div>
+            </div>
+            <div class="ggrid" data-aos="fade-up">
+               <div class="gitem"
+                  data-gi="0"
+                  data-gimg="img/OIP(31).webp"
+                  data-gtitle="E-commerce Website"
+                  data-gdesc="Full stack e-commerce site built with React, Node.js and MongoDB. Includes payment gateway and admin dashboard.">
+                  <img src="img/OIP (31).webp" alt="Web Project"/>
+                  <div class="gover"><span><i class="fas fa-expand-alt"></i> E-commerce Website</span></div>
+               </div>
+               <div class="gitem"
+                  data-gi="1"
+                  data-gimg="img/download (17).webp"
+                  data-gtitle="Mobile App UI"
+                  data-gdesc="Beautiful mobile app interface designed in Figma and developed with Flutter for both iOS and Android.">
+                  <img src="img/download (17).webp" alt="Mobile App"/>
+                  <div class="gover"><span><i class="fas fa-expand-alt"></i> Mobile App UI</span></div>
+               </div>
+               <div class="gitem"
+                  data-gi="2"
+                  data-gimg="img/pngtree-programming-software-development-on-a-computer-screen-for-modern-applications-photo-image_48531912.jpg"
+                  data-gtitle="AI Chatbot"
+                  data-gdesc="Python AI chatbot using NLP and Machine Learning. Trained on real data and deployed to the web.">
+                  <img src="img/pngtree-programming-software-development-on-a-computer-screen-for-modern-applications-photo-image_48531912.jpg" alt="AI"/>
+                  <div class="gover"><span><i class="fas fa-expand-alt"></i> AI Chatbot</span></div>
+               </div>
+               <div class="gitem"
+                  data-gi="3"
+                  data-gimg="img/th.webp"
+                  data-gtitle="Portfolio Website"
+                  data-gdesc="Responsive portfolio website with animations, dark mode and contact form. Built with HTML, CSS and JavaScript.">
+                  <img src="img/th.webp" alt="Portfolio"/>
+                  <div class="gover"><span><i class="fas fa-expand-alt"></i> Portfolio Website</span></div>
+               </div>
+               <div class="gitem"
+                  data-gi="4"
+                  data-gimg="img/1353890c3fd49bb972e1c0966cc35fcc.jpg"
+                  data-gtitle="Dashboard Project"
+                  data-gdesc="Admin dashboard built with React and Tailwind. Includes charts, tables, and user management system.">
+                  <img src="img/1353890c3fd49bb972e1c0966cc35fcc.jpg" alt="Dashboard"/>
+                  <div class="gover"><span><i class="fas fa-expand-alt"></i> Dashboard Project</span></div>
+               </div>
+            </div>
+         </div>
+      </section>
+      <!-- FIX 7 : GALLERY POPUP -->
+      <div id="galPop">
+         <div class="gpbox" style="border:2px solid #808080;">
+            <button class="gpclose" id="gpClose"><i class="fas fa-times"></i></button>
+            <img id="gpImg" src="" alt=""/>
+            <div class="gpcap">
+               <h5 id="gpTitle" style="color:#000;"></h5>
+               <p id="gpDesc" style="color:#111;"></p>
+            </div>
+            <div class="gpnav">
+               <button id="gpPrev" style="background:#000; color:#FFF;"><i class="fas fa-chevron-left me-1"></i>Prev</button>
+               <button id="gpNext" style="background:#000; color:#FFF;">Next <i class="fas fa-chevron-right ms-1"></i></button>
+            </div>
+         </div>
+      </div>
+	  
+	  
+      <!-- ============================================================
+         HISTORY : OUR JOURNEY AS CODING ACADEMY
+         ============================================================ -->
+      <section id="history">
+         <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+               <span class="slbl" style="color:#808080;">Our Journey</span>
+               <h2 class="stitle" style="color:#000;">A History of <span style="color:#808080;">Code102</span></h2>
+               <div class="sline" style="background:#808080;"></div>
+               <p class="sdesc mx-auto" style="max-width:480px; color:#111;">From a small bootcamp to Egypt's leading coding academy - every line of code written with passion.</p>
+            </div>
+            <div class="timeline" data-aos="fade-up">
+               <!-- ODD : text on LEFT -->
+               <div class="tli">
+                  <div class="tl-left">
+                     <div class="tlyear" style="background:#000; color:#FFF;">2021</div>
+                     <h5 style="color:#000;">The Beginning</h5>
+                     <p style="color:#111;">Code102 starts as a small coding bootcamp with 20 students. We taught HTML, CSS and JavaScript in a single classroom in Cairo.</p>
+                  </div>
+                  <div class="tl-center">
+                     <div class="tldot" style="background:#808080;"></div>
+                  </div>
+                  <div class="tl-right">
+                     <div class="tlyear" style="background:#000; color:#FFF;">2021</div>
+                     <h5 style="color:#000;">The Beginning</h5>
+                     <p style="color:#111;">Code102 starts as a small coding bootcamp with 20 students. We taught HTML, CSS and JavaScript in a single classroom in Cairo.</p>
+                  </div>
+               </div>
+               <!-- EVEN : text on RIGHT -->
+               <div class="tli">
+                  <div class="tl-left">
+                     <div class="tlyear" style="background:#000; color:#FFF;">2023</div>
+                     <h5 style="color:#000;">Online Platform Launch</h5>
+                     <p style="color:#111;">We launched our online platform with 15 courses. 1000+ students joined from across the Middle East in the first 6 months.</p>
+                  </div>
+                  <div class="tl-center">
+                     <div class="tldot" style="background:#808080;"></div>
+                  </div>
+                  <div class="tl-right">
+                     <div class="tlyear" style="background:#000; color:#FFF;">2023</div>
+                     <h5 style="color:#000;">Online Platform Launch</h5>
+                     <p style="color:#111;">We launched our online platform with 15 courses. 1000+ students joined from across the Middle East in the first 6 months.</p>
+                  </div>
+               </div>
+               <!-- ODD : text on LEFT -->
+               <div class="tli">
+                  <div class="tl-left">
+                     <div class="tlyear" style="background:#000; color:#FFF;">2024</div>
+                     <h5 style="color:#000;">AI & Data Track</h5>
+                     <p style="color:#111;">Added AI, Machine Learning and Data Science tracks. Partnered with tech companies to provide real internship opportunities.</p>
+                  </div>
+                  <div class="tl-center">
+                     <div class="tldot" style="background:#808080;"></div>
+                  </div>
+                  <div class="tl-right">
+                     <div class="tlyear" style="background:#000; color:#FFF;">2024</div>
+                     <h5 style="color:#000;">AI & Data Track</h5>
+                     <p style="color:#111;">Added AI, Machine Learning and Data Science tracks. Partnered with tech companies to provide real internship opportunities.</p>
+                  </div>
+               </div>
+               <!-- EVEN : text on RIGHT -->
+               <div class="tli">
+                  <div class="tl-left">
+                     <div class="tlyear" style="background:#000; color:#FFF;">2026</div>
+                     <h5 style="color:#000;">5000+ Graduates</h5>
+                     <p style="color:#111;">Now we have 50+ courses, 25 instructors, and 5000+ graduates working at top tech companies worldwide.</p>
+                  </div>
+                  <div class="tl-center">
+                     <div class="tldot" style="background:#808080;"></div>
+                  </div>
+                  <div class="tl-right">
+                     <div class="tlyear" style="background:#000; color:#FFF;">2026</div>
+                     <h5 style="color:#000;">5000+ Graduates</h5>
+                     <p style="color:#111;">Now we have 50+ courses, 25 instructors, and 5000+ graduates working at top tech companies worldwide.</p>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </section>
+	  
+	  
+      <!-- INSTRUCTORS -->
+      <section id="instructors" style="background:#F5F5F5;">
+         <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+               <span class="slbl" style="color:#808080;">The Teaching Team</span>
+               <h2 class="stitle" style="color:#000;">Meet Our Expert <span style="color:#808080;">Instructors</span></h2>
+               <div class="sline" style="background:#808080;"></div>
+            </div>
+            <div class="row g-4">
+               <div class="col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="0">
+                  <div class="chcard" style="border:1px solid #808080;">
+                     <div class="chimg">
+                        <img src="img/2.jpg" alt=""/>
+                        <div class="chsoc"><a href="#" style="background:#000;"><i class="fab fa-linkedin"></i></a><a href="#" style="background:#000;"><i class="fab fa-github"></i></a><a href="#" style="background:#000;"><i class="fab fa-twitter"></i></a></div>
+                     </div>
+                     <div class="chbody">
+                        <div class="chnm" style="color:#000;">Ahmed Hassan</div>
+                        <div class="chrole" style="color:#808080;">Lead Web Instructor</div>
+                        <div class="chexp" style="color:#111;">12 years experience</div>
+                     </div>
+                  </div>
+               </div>
+               <div class="col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="80">
+                  <div class="chcard" style="border:1px solid #808080;">
+                     <div class="chimg">
+                        <img src="img/1.jpg" alt=""/>
+                        <div class="chsoc"><a href="#" style="background:#000;"><i class="fab fa-linkedin"></i></a><a href="#" style="background:#000;"><i class="fab fa-github"></i></a><a href="#" style="background:#000;"><i class="fab fa-twitter"></i></a></div>
+                     </div>
+                     <div class="chbody">
+                        <div class="chnm" style="color:#000;">Sara Mohamed</div>
+                        <div class="chrole" style="color:#808080;">Python & AI Expert</div>
+                        <div class="chexp" style="color:#111;">8 years experience</div>
+                     </div>
+                  </div>
+               </div>
+               <div class="col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="160">
+                  <div class="chcard" style="border:1px solid #808080;">
+                     <div class="chimg">
+                        <img src="img/4.jpg" alt=""/>
+                        <div class="chsoc"><a href="#" style="background:#000;"><i class="fab fa-linkedin"></i></a><a href="#" style="background:#000;"><i class="fab fa-github"></i></a><a href="#" style="background:#000;"><i class="fab fa-twitter"></i></a></div>
+                     </div>
+                     <div class="chbody">
+                        <div class="chnm" style="color:#000;">Omar Khaled</div>
+                        <div class="chrole" style="color:#808080;">Mobile App Instructor</div>
+                        <div class="chexp" style="color:#111;">10 years experience</div>
+                     </div>
+                  </div>
+               </div>
+               <div class="col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="240">
+                  <div class="chcard" style="border:1px solid #808080;">
+                     <div class="chimg">
+                        <img src="img/3.jpg" alt=""/>
+                        <div class="chsoc"><a href="#" style="background:#000;"><i class="fab fa-linkedin"></i></a><a href="#" style="background:#000;"><i class="fab fa-github"></i></a><a href="#" style="background:#000;"><i class="fab fa-twitter"></i></a></div>
+                     </div>
+                     <div class="chbody">
+                        <div class="chnm" style="color:#000;">Nour Ibrahim</div>
+                        <div class="chrole" style="color:#808080;">Cyber Security Lead</div>
+                        <div class="chexp" style="color:#111;">9 years experience</div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </section>
+	  
+	  
+      <!-- COURSE SCHEDULE -->
+      <section id="hours" style="background:#000;">
+         <div class="hrsbg"></div>
+         <div class="container" style="position:relative;z-index:2;">
+            <div class="text-center mb-5" data-aos="fade-up">
+               <span class="slbl" style="color:#808080;">Course Schedule</span>
+               <h2 class="stitle" style="color:#FFF;">We're <span style="color:#808080;">Live For You</span></h2>
+               <div class="sline" style="background:#808080;"></div>
+            </div>
+            <div class="row g-4 align-items-start">
+               <div class="col-lg-5" data-aos="fade-right">
+                  <div class="hrscard" style="background:#111; border:1px solid #808080;">
+                     <div class="hrsrow">
+                        <span class="hrsday" style="color:#FFF;"><i class="fas fa-calendar-day me-2" style="color:#808080;"></i>Monday - Tuesday</span>
+                        <div class="d-flex align-items-center gap-2">
+                           <div class="hdot off" style="background:#808080;"></div>
+                           <span class="hrstime" style="color:#808080;">Self-Paced</span>
+                        </div>
+                     </div>
+                     <div class="hrsrow">
+                        <span class="hrsday" style="color:#FFF;"><i class="fas fa-calendar-day me-2" style="color:#808080;"></i>Wednesday - Thursday</span>
+                        <div class="d-flex align-items-center gap-2">
+                           <div class="hdot on" style="background:#FFF;"></div>
+                           <span class="hrstime" style="color:#FFF;">Live: 6:00 PM - 10:00 PM</span>
+                        </div>
+                     </div>
+                     <div class="hrsrow">
+                        <span class="hrsday" style="color:#FFF;"><i class="fas fa-calendar-day me-2" style="color:#808080;"></i>Friday</span>
+                        <div class="d-flex align-items-center gap-2">
+                           <div class="hdot on" style="background:#FFF;"></div>
+                           <span class="hrstime" style="color:#FFF;">Live: 3:00 PM - 9:00 PM</span>
+                        </div>
+                     </div>
+                     <div class="hrsrow">
+                        <span class="hrsday" style="color:#FFF;"><i class="fas fa-calendar-day me-2" style="color:#808080;"></i>Saturday</span>
+                        <div class="d-flex align-items-center gap-2">
+                           <div class="hdot on" style="background:#FFF;"></div>
+                           <span class="hrstime" style="color:#FFF;">Live: 10:00 AM - 4:00 PM</span>
+                        </div>
+                     </div>
+                     <div class="hrsrow">
+                        <span class="hrsday" style="color:#FFF;"><i class="fas fa-calendar-day me-2" style="color:#808080;"></i>Sunday</span>
+                        <div class="d-flex align-items-center gap-2">
+                           <div class="hdot off" style="background:#808080;"></div>
+                           <span class="hrstime" style="color:#808080;">Closed - Recorded Only</span>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+               <div class="col-lg-3" data-aos="zoom-in">
+                  <div class="hrscta" style="background:#111; border:1px solid #808080;">
+                     <i class="fas fa-graduation-cap fa-2x mb-3" style="color:#808080;"></i>
+                     <h4 style="color:#FFF;">Start Learning</h4>
+                     <p style="color:#FFF;">Get instant access to all courses</p>
+                     <a href="#courses" class="btnw" style="background:#FFF; color:#000;">Enroll Now</a>
+                  </div>
+               </div>
+               <div class="col-lg-4" data-aos="fade-left">
+                  <div class="hrscard" style="background:#111; border:1px solid #808080;">
+                     <h5 style="color:#fff;margin-bottom:18px;font-family:'Poppins',sans-serif;font-size:.95rem;font-weight:700;"><i class="fas fa-map-marker-alt me-2" style="color:#808080;"></i>Contact Us</h5>
+                     <div class="hrsrow"><span class="hrsday" style="color:#FFF;"><i class="fas fa-location-dot me-2" style="color:#808080;"></i>Address</span><span class="hrstime" style="font-size:.8rem; color:#FFF;">Cairo, Egypt</span></div>
+                     <div class="hrsrow"><span class="hrsday" style="color:#FFF;"><i class="fas fa-phone me-2" style="color:#808080;"></i>Phone</span><span class="hrstime" style="font-size:.8rem; color:#FFF;">+20 12 235 67890</span></div>
+                     <div class="hrsrow"><span class="hrsday" style="color:#FFF;"><i class="fas fa-envelope me-2" style="color:#808080;"></i>Email</span><span class="hrstime" style="font-size:.8rem; color:#FFF;">hello@code102.com</span></div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </section>
+	  
+	  
+      <!-- TESTIMONIALS -->
+      <section id="testimonials">
+         <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+               <span class="slbl" style="color:#808080;">Student Reviews</span>
+               <h2 class="stitle" style="color:#000;">What Our <span style="color:#808080;">Students Say</span></h2>
+               <div class="sline" style="background:#808080;"></div>
+            </div>
+            <div class="swiper tesSwiper" data-aos="fade-up">
+               <div class="swiper-wrapper">
+                  <div class="swiper-slide">
+                     <div class="tescard" style="border:1px solid #808080;">
+                        <div class="tesq" style="color:#808080;">"</div>
+                        <div class="tess"><i class="fas fa-star" style="color:#808080;"></i><i class="fas fa-star" style="color:#808080;"></i><i class="fas fa-star" style="color:#808080;"></i><i class="fas fa-star" style="color:#808080;"></i><i class="fas fa-star" style="color:#808080;"></i></div>
+                        <p class="testxt" style="color:#111;">Honestly the best coding course I've ever taken. The Full Stack project was incredible - real world code, great support. I got a job 2 months after finishing!</p>
+                        <div class="tesauth">
+                           <img src="img/1.jpg" alt=""/>
+                           <div>
+                              <div class="tesnm" style="color:#000;">Mohamed Ali</div>
+                              <div class="tesrl" style="color:#808080;">Frontend Developer</div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+                  <div class="swiper-slide">
+                     <div class="tescard" style="border:1px solid #808080;">
+                        <div class="tesq" style="color:#808080;">"</div>
+                        <div class="tess"><i class="fas fa-star" style="color:#808080;"></i><i class="fas fa-star" style="color:#808080;"></i><i class="fas fa-star" style="color:#808080;"></i><i class="fas fa-star" style="color:#808080;"></i><i class="fas fa-star" style="color:#808080;"></i></div>
+                        <p class="testxt" style="color:#111;">Started from zero and now I'm building apps with Flutter. The instructors explain everything clearly and the projects are amazing. Best investment ever.</p>
+                        <div class="tesauth">
+                           <img src="img/2.jpg" alt=""/>
+                           <div>
+                              <div class="tesnm" style="color:#000;">Fatma Ahmed</div>
+                              <div class="tesrl" style="color:#808080;">Mobile Developer</div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+                  <div class="swiper-slide">
+                     <div class="tescard" style="border:1px solid #808080;">
+                        <div class="tesq" style="color:#808080;">"</div>
+                        <div class="tess"><i class="fas fa-star" style="color:#808080;"></i><i class="fas fa-star" style="color:#808080;"></i><i class="fas fa-star" style="color:#808080;"></i><i class="fas fa-star" style="color:#808080;"></i><i class="fas fa-star" style="color:#808080;"></i></div>
+                        <p class="testxt" style="color:#111;">The Python and AI course blew my mind. I didn't expect that depth from an online course. Great mentorship and career support. Highly recommended!</p>
+                        <div class="tesauth">
+                           <img src="img/3.jpg" alt=""/>
+                           <div>
+                              <div class="tesnm" style="color:#000;">Omar Hassan</div>
+                              <div class="tesrl" style="color:#808080;">Data Scientist</div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+                  <div class="swiper-slide">
+                     <div class="tescard" style="border:1px solid #808080;">
+                        <div class="tesq" style="color:#808080;">"</div>
+                        <div class="tess"><i class="fas fa-star" style="color:#808080;"></i><i class="fas fa-star" style="color:#808080;"></i><i class="fas fa-star" style="color:#808080;"></i><i class="fas fa-star" style="color:#808080;"></i><i class="fas fa-star" style="color:#808080;"></i></div>
+                        <p class="testxt" style="color:#111;">Enrolled 20 employees from my company and the results were flawless. Professional content, on time delivery and real projects. Cyber Security track was the best!</p>
+                        <div class="tesauth">
+                           <img src="img/4.jpg" alt=""/>
+                           <div>
+                              <div class="tesnm" style="color:#000;">David Chen</div>
+                              <div class="tesrl" style="color:#808080;">Tech Lead</div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+               <div class="swiper-pagination mt-4" style="position:static;"></div>
+            </div>
+         </div>
+      </section>
+	  
+      <!-- ENROLLMENT FORM -->
+      <section id="reservation" style="background:#F5F5F5;">
+         <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+               <span class="slbl" style="color:#808080;">Join Us</span>
+               <h2 class="stitle" style="color:#000;">Enroll in <span style="color:#808080;">Your Course</span></h2>
+               <div class="sline" style="background:#808080;"></div>
+               <p class="sdesc mx-auto" style="max-width:480px; color:#111;">Start your coding journey today. We recommend enrolling early to get bonus materials and 1-on-1 mentorship.</p>
+            </div>
+            <div class="row g-4 align-items-start">
+               <div class="col-lg-4" data-aos="fade-right">
+                  <div style="background:#000;border-radius:18px;padding:36px;">
+                     <h4 style="color:#fff;font-size:1.3rem;margin-bottom:8px;">Need Help?</h4>
+                     <p style="color:rgba(255,255,255,.55);font-size:.85rem;margin-bottom:26px;">We're here to help you choose the right learning path.</p>
+                     <div class="d-flex flex-column gap-3">
+                        <div class="d-flex align-items-center gap-3">
+                           <div style="width:46px;height:46px;border-radius:11px;background:rgba(128,128,128,.2);display:flex;align-items:center;justify-content:center;color:#FFF;font-size:1.1rem;flex-shrink:0;"><i class="fas fa-clock"></i></div>
+                           <div><strong style="display:block;color:#ccc;font-size:.78rem;text-transform:uppercase;letter-spacing:.8px;">Course Access</strong><span style="color:#fff;font-size:.87rem;">24/7 Lifetime Access</span></div>
+                        </div>
+                        <div class="d-flex align-items-center gap-3">
+                           <div style="width:46px;height:46px;border-radius:11px;background:rgba(128,128,128,.2);display:flex;align-items:center;justify-content:center;color:#FFF;font-size:1.1rem;flex-shrink:0;"><i class="fas fa-phone-alt"></i></div>
+                           <div><strong style="display:block;color:#ccc;font-size:.78rem;text-transform:uppercase;letter-spacing:.8px;">Call for Support</strong><span style="color:#fff;font-size:.87rem;">+20 12 235 67890</span></div>
+                        </div>
+                        <div class="d-flex align-items-center gap-3">
+                           <div style="width:46px;height:46px;border-radius:11px;background:rgba(128,128,128,.2);display:flex;align-items:center;justify-content:center;color:#FFF;font-size:1.1rem;flex-shrink:0;"><i class="fas fa-users"></i></div>
+                           <div><strong style="display:block;color:#ccc;font-size:.78rem;text-transform:uppercase;letter-spacing:.8px;">Group Training</strong><span style="color:#fff;font-size:.87rem;">Corporate packages available</span></div>
+                        </div>
+                        <div class="d-flex align-items-center gap-3">
+                           <div style="width:46px;height:46px;border-radius:11px;background:rgba(128,128,128,.2);display:flex;align-items:center;justify-content:center;color:#FFF;font-size:1.1rem;flex-shrink:0;"><i class="fas fa-certificate"></i></div>
+                           <div><strong style="display:block;color:#ccc;font-size:.78rem;text-transform:uppercase;letter-spacing:.8px;">Certificate</strong><span style="color:#fff;font-size:.87rem;">Verified certificate included</span></div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+               <div class="col-lg-8" data-aos="fade-left">
+                  <div class="fcard" style="background:#FFF; border:1px solid #808080;">
+                     <div class="row g-3">
+                        <div class="col-sm-6"><label class="flbl" style="color:#000;">Full Name *</label><input type="text" class="fctrl" style="border:1px solid #808080;" placeholder="John Doe"/></div>
+                        <div class="col-sm-6"><label class="flbl" style="color:#000;">Phone Number *</label><input type="tel" class="fctrl" style="border:1px solid #808080;" placeholder="+20 100 000-0000"/></div>
+                        <div class="col-sm-6"><label class="flbl" style="color:#000;">Email Address *</label><input type="email" class="fctrl" style="border:1px solid #808080;" placeholder="you@email.com"/></div>
+                        <div class="col-sm-6">
+                           <label class="flbl" style="color:#000;">Choose Course *</label>
+                           <select class="fctrl" style="border:1px solid #808080;">
+                              <option>Full Stack Web Development</option>
+                              <option>Python for Beginners</option>
+                              <option>Flutter Mobile App</option>
+                              <option>Machine Learning</option>
+                              <option>Cyber Security</option>
+                              <option>UI/UX Design</option>
+                           </select>
+                        </div>
+                        <div class="col-sm-6"><label class="flbl" style="color:#000;">Start Date *</label><input type="date" class="fctrl" style="border:1px solid #808080;"/></div>
+                        <div class="col-sm-6">
+                           <label class="flbl" style="color:#000;">Learning Mode *</label>
+                           <select class="fctrl" style="border:1px solid #808080;">
+                              <option>Live Sessions</option>
+                              <option>Self-Paced</option>
+                              <option>Hybrid</option>
+                           </select>
+                        </div>
+                        <div class="col-12"><label class="flbl" style="color:#000;">Message</label><textarea class="fctrl" style="border:1px solid #808080;" rows="3" placeholder="Tell us about your coding experience..."></textarea></div>
+                        <div class="col-12"><button class="btn-red w-100 justify-content-center" id="resBtn" style="background:#000; color:#FFF; border:1px solid #808080;"><i class="fas fa-graduation-cap"></i>Confirm Enrollment</button></div>
+                     </div>
+                     <div class="sucmsg" id="resOk">
+                        <i class="fas fa-check-circle" style="color:#000;"></i>
+                        <p style="color:#000;">Enrollment confirmed! We'll email you the course details shortly.</p>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </section>
+<br><br><br>
+<br>
+
+
+      <div class="row g-4">
+                        <span class="slbl text-center" style="color:#adadad;">Get In Touch</span>
+               <h2 class="stitle text-center" style="color:#000;">Our Latest Blog 
+<span style="color:#808080;">Posts</span></h2>
+               <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="0">
+                  <div class="blcard" style="border:1px solid #808080;">
+                     <div class="blimg">
+                        <img src="img/download (16).webp" alt=""/>
+                        <div class="bldatebdg" style="background:#000;"><span class="bd">14</span><span class="bm">Mar</span></div>
+                     </div>
+                     <div class="blbody">
+                        <div class="bltag" style="color:#808080;">Web Development</div>
+                        <div class="bltit"><a href="#" style="color:#000;">Is JavaScript Still Worth Learning in 2026?</a></div>
+                        <div class="blmeta"><span style="color:#111;"><i class="fas fa-user" style="color:#808080;"></i>Ahmed Hassan</span><span style="color:#111;"><i class="fas fa-comment" style="color:#808080;"></i>24 Comments</span></div>
+                        <a href="#" class="blmore" style="color:#000;">Read More <i class="fas fa-arrow-right"></i></a>
+                     </div>
+                  </div>
+               </div>
+               <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="80">
+                  <div class="blcard" style="border:1px solid #808080;">
+                     <div class="blimg">
+                        <img src="img/OIP (31).webp" alt=""/>
+                        <div class="bldatebdg" style="background:#000;"><span class="bd">28</span><span class="bm">Feb</span></div>
+                     </div>
+                     <div class="blbody">
+                        <div class="bltag" style="color:#808080;">AI & Data</div>
+                        <div class="bltit"><a href="#" style="color:#000;">Top 10 AI Tools Every Developer Should Know in 2026</a></div>
+                        <div class="blmeta"><span style="color:#111;"><i class="fas fa-user" style="color:#808080;"></i>Sara Mohamed</span><span style="color:#111;"><i class="fas fa-comment" style="color:#808080;"></i>18 Comments</span></div>
+                        <a href="#" class="blmore" style="color:#000;">Read More <i class="fas fa-arrow-right"></i></a>
+                     </div>
+                  </div>
+               </div>
+               <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="160">
+                  <div class="blcard" style="border:1px solid #808080;">
+                     <div class="blimg">
+                        <img src="img/OIP (32).webp" alt=""/>
+                        <div class="bldatebdg" style="background:#000;"><span class="bd">05</span><span class="bm">Jan</span></div>
+                     </div>
+                     <div class="blbody">
+                        <div class="bltag" style="color:#808080;">Career Tips</div>
+                        <div class="bltit"><a href="#" style="color:#000;">How to Land Your First Developer Job: Complete Guide</a></div>
+                        <div class="blmeta"><span style="color:#111;"><i class="fas fa-user" style="color:#808080;"></i>Omar Khaled</span><span style="color:#111;"><i class="fas fa-comment" style="color:#808080;"></i>32 Comments</span></div>
+                        <a href="#" class="blmore" style="color:#000;">Read More <i class="fas fa-arrow-right"></i></a>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </section>
+	  
+      <!-- NEWSLETTER -->
+      <section id="newsletter" style="background:#000;">
+         <div class="nlbg"></div>
+         <div class="container">
+            <div class="nlw text-center" data-aos="zoom-in">
+               <span class="slbl" style="color:#808080;">Stay Updated</span>
+               <h2 class="mb-3" style="color:#FFF;">Subscribe &amp; Get <span style="color:#808080;">Free Resources</span></h2>
+               <p class="mb-4" style="color:#FFF;">Get 20% off your first course plus free coding cheatsheets and tutorials</p>
+               <div class="nl-form-wrap">
+                  <input class="nlinput" type="email" id="nlEmail" placeholder="Enter your email address..." style="border:1px solid #808080;"/>
+                  <button class="nlbtn" id="nlBtn" style="background:#808080; color:#FFF;"><i class="fas fa-paper-plane me-1"></i>Subscribe</button>
+               </div>
+               <p style="color:#808080;font-size:.76rem;margin-top:11px;"><i class="fas fa-lock me-1"></i>No spam, unsubscribe anytime.</p>
+            </div>
+         </div>
+      </section>
+	  
+      <!-- ============================================================
+         FIX 6 : CONTACT FORM
+         ============================================================ -->
+      <section id="contact-section">
+         <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+               <span class="slbl" style="color:#808080;">Get In Touch</span>
+               <h2 class="stitle" style="color:#000;">Contact <span style="color:#808080;">Us</span></h2>
+               <div class="sline" style="background:#808080;"></div>
+               <p class="sdesc mx-auto" style="max-width:480px; color:#111;">Have a question about courses, or want corporate training? We'd love to hear from you.</p>
+            </div>
+            <div class="row g-4">
+               <div class="col-lg-4" data-aos="fade-right">
+                  <div class="ctdark" style="background:#000;">
+                     <h4 style="color:#FFF;">Let's Talk</h4>
+                     <p class="ctsub" style="color:#FFF;">We typically respond within 2 hours during business hours.</p>
+                     <div class="ctitem">
+                        <div class="cticon" style="background:#808080;"><i class="fas fa-map-marker-alt"></i></div>
+                        <div class="ctinfo"><strong style="color:#FFF;">Address</strong><span style="color:#FFF;">Cairo, Egypt</span></div>
+                     </div>
+                     <div class="ctitem">
+                        <div class="cticon" style="background:#808080;"><i class="fas fa-phone-alt"></i></div>
+                        <div class="ctinfo"><strong style="color:#FFF;">Phone</strong><span style="color:#FFF;">+20 12 235 67890</span></div>
+                     </div>
+                     <div class="ctitem">
+                        <div class="cticon" style="background:#808080;"><i class="fas fa-envelope"></i></div>
+                        <div class="ctinfo"><strong style="color:#FFF;">Email</strong><span style="color:#FFF;">hello@code102.com</span></div>
+                     </div>
+                     <div class="ctitem">
+                        <div class="cticon" style="background:#808080;"><i class="fas fa-clock"></i></div>
+                        <div class="ctinfo"><strong style="color:#FFF;">Working Hours</strong><span style="color:#FFF;">Sat - Thu: 9 AM - 10 PM</span></div>
+                     </div>
+                     <div class="ctsocrow">
+                        <a href="#" style="background:#808080;"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" style="background:#808080;"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" style="background:#808080;"><i class="fab fa-github"></i></a>
+                        <a href="#" style="background:#808080;"><i class="fab fa-youtube"></i></a>
+                     </div>
+                  </div>
+               </div>
+               <div class="col-lg-8" data-aos="fade-left">
+                  <div class="fcard" style="border:1px solid #808080;">
+                     <div class="row g-3">
+                        <div class="col-sm-6"><label class="flbl" style="color:#000;">Your Name *</label><input type="text" class="fctrl" style="border:1px solid #808080;" placeholder="John Doe"/></div>
+                        <div class="col-sm-6"><label class="flbl" style="color:#000;">Email Address *</label><input type="email" class="fctrl" style="border:1px solid #808080;" placeholder="you@email.com"/></div>
+                        <div class="col-sm-6"><label class="flbl" style="color:#000;">Phone Number</label><input type="tel" class="fctrl" style="border:1px solid #808080;" placeholder="+20 100 000-0000"/></div>
+                        <div class="col-sm-6">
+                           <label class="flbl" style="color:#000;">Subject *</label>
+                           <select class="fctrl" style="border:1px solid #808080;">
+                              <option>General Inquiry</option>
+                              <option>Corporate Training</option>
+                              <option>Course Feedback</option>
+                              <option>Become Instructor</option>
+                              <option>Technical Support</option>
+                           </select>
+                        </div>
+                        <div class="col-12"><label class="flbl" style="color:#000;">Message *</label><textarea class="fctrl" style="border:1px solid #808080;" rows="5" placeholder="Write your message here..."></textarea></div>
+                        <div class="col-12"><button class="btn-red" id="ctcBtn" style="background:#000; color:#FFF; border:1px solid #808080;"><i class="fas fa-paper-plane"></i>Send Message</button></div>
+                     </div>
+                     <div class="sucmsg" id="ctcOk">
+                        <i class="fas fa-check-circle" style="color:#000;"></i>
+                        <p style="color:#000;">Message sent! We'll reply within 2 hours.</p>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </section>
+	  
+      <!-- FOOTER -->
+      <footer style="background:#111;">
+         <div class="container">
+            <div class="row g-5">
+               <div class="col-lg-4">
+                  <div class="fnm" style="color:#FFF;">Code<span style="color:#808080;">102</span></div>
+                  <p class="fdesc" style="color:#FFF;">We help you learn to code from zero to pro. Real projects, expert instructors, and career support for aspiring developers.</p>
+                  <div class="fsoc">
+                     <a href="#" style="background:#808080;"><i class="fab fa-facebook-f"></i></a>
+                     <a href="#" style="background:#808080;"><i class="fab fa-instagram"></i></a>
+                     <a href="#" style="background:#808080;"><i class="fab fa-linkedin"></i></a>
+                     <a href="#" style="background:#808080;"><i class="fab fa-youtube"></i></a>
+                     <a href="#" style="background:#808080;"><i class="fab fa-github"></i></a>
+                  </div>
+               </div>
+               <div class="col-sm-6 col-lg-2">
+                  <div class="ftit" style="color:#FFF;">Quick Links</div>
+                  <ul class="flinks ps-0">
+                     <li><a href="#hero" style="color:#FFF;"><i class="fas fa-chevron-right" style="color:#808080;"></i>Home</a></li>
+                     <li><a href="#about" style="color:#FFF;"><i class="fas fa-chevron-right" style="color:#808080;"></i>About Us</a></li>
+                     <li><a href="#courses" style="color:#FFF;"><i class="fas fa-chevron-right" style="color:#808080;"></i>Our Courses</a></li>
+                     <li><a href="#reservation" style="color:#FFF;"><i class="fas fa-chevron-right" style="color:#808080;"></i>Enroll</a></li>
+                     <li><a href="#blog" style="color:#FFF;"><i class="fas fa-chevron-right" style="color:#808080;"></i>Blog</a></li>
+                     <li><a href="#contact-section" style="color:#FFF;"><i class="fas fa-chevron-right" style="color:#808080;"></i>Contact</a></li>
+                  </ul>
+               </div>
+               <div class="col-sm-6 col-lg-2">
+                  <div class="ftit" style="color:#FFF;">Our Tracks</div>
+                  <ul class="flinks ps-0">
+                     <li><a href="#courses" style="color:#FFF;"><i class="fas fa-chevron-right" style="color:#808080;"></i>Web Development</a></li>
+                     <li><a href="#courses" style="color:#FFF;"><i class="fas fa-chevron-right" style="color:#808080;"></i>Python</a></li>
+                     <li><a href="#courses" style="color:#FFF;"><i class="fas fa-chevron-right" style="color:#808080;"></i>Mobile Apps</a></li>
+                     <li><a href="#courses" style="color:#FFF;"><i class="fas fa-chevron-right" style="color:#808080;"></i>AI & Data</a></li>
+                     <li><a href="#courses" style="color:#FFF;"><i class="fas fa-chevron-right" style="color:#808080;"></i>Cyber Security</a></li>
+                     <li><a href="#courses" style="color:#FFF;"><i class="fas fa-chevron-right" style="color:#808080;"></i>UI/UX Design</a></li>
+                  </ul>
+               </div>
+               <div class="col-lg-4">
+                  <div class="ftit" style="color:#FFF;">Get In Touch</div>
+                  <div class="fci">
+                     <div class="fciico" style="background:#808080;"><i class="fas fa-map-marker-alt"></i></div>
+                     <div class="fciinfo"><strong style="color:#FFF;">Address</strong><span style="color:#FFF;">Cairo, Egypt</span></div>
+                  </div>
+                  <div class="fci">
+                     <div class="fciico" style="background:#808080;"><i class="fas fa-phone-alt"></i></div>
+                     <div class="fciinfo"><strong style="color:#FFF;">Phone</strong><span style="color:#FFF;">+20 12 235 67890</span></div>
+                  </div>
+                  <div class="fci">
+                     <div class="fciico" style="background:#808080;"><i class="fas fa-envelope"></i></div>
+                     <div class="fciinfo"><strong style="color:#FFF;">Email</strong><span style="color:#FFF;">hello@code102.com</span></div>
+                  </div>
+                  <div class="fci">
+                     <div class="fciico" style="background:#808080;"><i class="fas fa-clock"></i></div>
+                     <div class="fciinfo"><strong style="color:#FFF;">Hours</strong><span style="color:#FFF;">Sat - Thu: 09 AM - 10 PM</span></div>
+                  </div>
+               </div>
+            </div>
+         </div>
+         <div class="fbot" style="border-top:1px solid #808080;">
+            <div class="container">
+               <div class="d-flex justify-content-between align-items-center flex-wrap gap-2">
+                  <p style="color:#FFF;">&copy 2026 <span style="color:#808080;">Code102 Academy</span>. All Rights Reserved.</p>
+                  <div><a href="#" style="color:#FFF;">Privacy Policy</a><a href="#" style="color:#FFF;">Terms</a><a href="#" style="color:#FFF;">Cookies</a></div>
+               </div>
+            </div>
+         </div>
+      </footer>
+      <!-- Back to top -->
+      <button id="btt" onclick="window.scrollTo({top:0,behavior:'smooth'})" style="background:#000; color:#FFF;"><i class="fas fa-chevron-up"></i></button>
+    
+	<!-- jQuery -->
+      <script src="js/jquery-3.7.1.min.js"></script>
+      <!-- Bootstrap 5 -->
+      <script src="js/bootstrap.bundle.min.js"></script>
+      <!-- AOS -->
+      <script src="js/aos.js"></script>
+      <!-- Swiper -->
+      <script src="js/swiper-bundle.min.js"></script>
+      <!-- CounterUp -->
+      <script src="js/jquery.magnific-popup.min.js"></script>
+      <!-- Main js -->
+      <script src="js/main.js"></script>
+   </body>
+</html>
